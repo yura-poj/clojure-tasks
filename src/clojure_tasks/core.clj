@@ -1,7 +1,3 @@
-(ns clojure-tasks.core
-  (:gen-class))
+(ns clojure-tasks.core)
 
-(defn -main
-  "I don't do a whole lot ... yet."
-  [& args]
-  (println "Hello, World!"))
+(defn -main [& _])
